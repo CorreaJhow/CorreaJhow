@@ -33,10 +33,10 @@ Fora do expediente faço site e sistema pequeno pra negócio local, toco baixo e
 <sub>Atualizado todo dia por uma GitHub Action.</sub>
 
 <!-- RECENTES:INICIO -->
+- [**radar-descontos-site**](https://github.com/CorreaJhow/radar-descontos-site) · <sub>04/12/2026</sub>
 - [**raio-x-github**](https://github.com/CorreaJhow/raio-x-github): Skill do Claude Code em PT-BR que faz um raio-x do seu GitHub: auditoria de segurança, nota e script revisável · <sub>25/11/2026</sub>
 - [**tp-flame-organization**](https://github.com/CorreaJhow/tp-flame-organization): PWA de cifras e repertório pra equipe de louvor: offline no palco, transposição de tom e sync via Google Sheets · <sub>25/11/2026</sub>
 - [**dotnet-na-pratica**](https://github.com/CorreaJhow/dotnet-na-pratica): Conceitos do .NET e C# com exemplo que roda e medido, em PT-BR. Estudo em público. · <sub>21/11/2026</sub>
-- [**skills-br**](https://github.com/CorreaJhow/skills-br): Skills do Claude Code em português: debug, verificação, handoff, SEO e estudo. Grátis, testadas. · <sub>19/11/2026</sub>
 <!-- RECENTES:FIM -->
 
 ### No dia a dia
