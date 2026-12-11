@@ -49,7 +49,7 @@ Fora do expediente faço site e sistema pequeno pra negócio local, toco baixo e
 <sub>Atualizado todo dia por uma GitHub Action.</sub>
 
 <!-- RECENTES:INICIO -->
-- [**radar-descontos-site**](https://github.com/CorreaJhow/radar-descontos-site) · <sub>09/12/2026</sub>
+- [**radar-descontos-site**](https://github.com/CorreaJhow/radar-descontos-site) · <sub>10/12/2026</sub>
 - [**gaveta-cam**](https://github.com/CorreaJhow/gaveta-cam): No webcam? Turn the phone in your drawer into a camera for your PC, right in the browser (WebRTC). · <sub>08/12/2026</sub>
 - [**raio-x-github**](https://github.com/CorreaJhow/raio-x-github): Skill do Claude Code em PT-BR que faz um raio-x do seu GitHub: auditoria de segurança, nota e script revisável · <sub>25/11/2026</sub>
 - [**tp-flame-organization**](https://github.com/CorreaJhow/tp-flame-organization): PWA de cifras e repertório pra equipe de louvor: offline no palco, transposição de tom e sync via Google Sheets · <sub>25/11/2026</sub>
