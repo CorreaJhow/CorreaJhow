@@ -27,6 +27,7 @@ Fora do expediente faço site e sistema pequeno pra negócio local, toco baixo e
 - [**csharp-15-na-pratica**](https://github.com/CorreaJhow/csharp-15-na-pratica): cada novidade do C# 15 / .NET 11 num exemplo que compila, com cenário do dia a dia.
 
 **Coisa que roda no mundo real**
+- [**peephole**](https://github.com/CorreaJhow/peephole) · [site](https://peephole-zeta.vercel.app): câmera IP de casa ao vivo no navegador, sem nuvem, sem conta e sem abrir porta no roteador. Atraso abaixo de 1 segundo, setas pra girar a câmera e aviso de movimento por Telegram ou e-mail. Node + go2rtc, MIT.
 - [**gaveta-cam**](https://github.com/CorreaJhow/gaveta-cam) · [site](https://gaveta-cam.vercel.app) · [download](https://github.com/CorreaJhow/gaveta-cam/releases/latest): o celular parado na gaveta vira a webcam do PC. 1080p, controles pelo computador, microfone opcional e fundo desfocado. WebRTC no site, C# no app para Windows.
 - [**tp-flame-organization**](https://github.com/CorreaJhow/tp-flame-organization) · [demo](https://tp-flame-organization.vercel.app): cifras e repertório pra equipe de louvor. Funciona offline no palco, transpõe o tom e sincroniza pelo Google Sheets.
 - [**FotoPrint**](https://github.com/CorreaJhow/FotoPrint): impressão instantânea de fotos em evento. O convidado manda pelo celular, a impressora solta. Blazor Server.

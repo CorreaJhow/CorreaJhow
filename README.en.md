@@ -27,6 +27,7 @@ Off the clock I build sites and small systems for local businesses, play bass, a
 - [**csharp-15-na-pratica**](https://github.com/CorreaJhow/csharp-15-na-pratica): every C# 15 / .NET 11 feature as an example that compiles, with a real-life scenario.
 
 **Stuff that runs in the real world**
+- [**peephole**](https://github.com/CorreaJhow/peephole) · [site](https://peephole-zeta.vercel.app): watch your home IP cameras live in the browser, with no cloud, no account and no port opened on your router. Under a second of delay, arrows to move the camera and motion alerts over Telegram or e-mail. Node + go2rtc, MIT.
 - [**gaveta-cam**](https://github.com/CorreaJhow/gaveta-cam) · [site](https://gaveta-cam.vercel.app) · [download](https://github.com/CorreaJhow/gaveta-cam/releases/latest): the phone sitting in your drawer becomes your PC webcam. 1080p, controls from the computer, optional microphone and background blur. WebRTC on the web, C# in the Windows app.
 - [**tp-flame-organization**](https://github.com/CorreaJhow/tp-flame-organization) · [demo](https://tp-flame-organization.vercel.app): chord sheets and setlists for a worship team. Works offline on stage, transposes key, syncs via Google Sheets.
 - [**FotoPrint**](https://github.com/CorreaJhow/FotoPrint): instant photo printing at events. Guests upload from their phone, the printer spits it out. Blazor Server.
