@@ -50,9 +50,9 @@ Fora do expediente faço site e sistema pequeno pra negócio local, toco baixo e
 <sub>Atualizado todo dia por uma GitHub Action.</sub>
 
 <!-- RECENTES:INICIO -->
-- [**peephole**](https://github.com/CorreaJhow/peephole): Visualizador leve de cameras IP de casa (RTSP/ONVIF), ao vivo, sem o peso do iCSee · <sub>18/12/2026</sub>
-- [**radar-descontos-site**](https://github.com/CorreaJhow/radar-descontos-site) · <sub>18/12/2026</sub>
-- [**gaveta-cam**](https://github.com/CorreaJhow/gaveta-cam): No webcam? Turn the phone in your drawer into a camera for your PC, right in the browser (WebRTC). · <sub>14/12/2026</sub>
+- [**radar-descontos-site**](https://github.com/CorreaJhow/radar-descontos-site) · <sub>19/12/2026</sub>
+- [**peephole**](https://github.com/CorreaJhow/peephole): Lightweight, open-source live viewer for home IP cameras (RTSP/ONVIF). No cloud, no open ports. · <sub>18/12/2026</sub>
+- [**gaveta-cam**](https://github.com/CorreaJhow/gaveta-cam): No webcam? Turn the phone in your drawer into a camera for your PC, right in the browser (WebRTC). · <sub>18/12/2026</sub>
 - [**tp-flame-organization**](https://github.com/CorreaJhow/tp-flame-organization): PWA de cifras e repertório pra equipe de louvor: offline no palco, transposição de tom e sync via Google Sheets · <sub>12/12/2026</sub>
 <!-- RECENTES:FIM -->
 
